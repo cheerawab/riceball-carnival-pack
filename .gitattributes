@@ -1,0 +1,9 @@
+# 不要做任何換行或文字轉換：manifest 的 sha512 是對「原始位元組」算的，改了就驗證失敗。
+* -text
+*.jar binary
+*.zip binary
+*.ogg binary
+*.png binary
+*.nbt binary
+*.dat binary
+*.dylib binary

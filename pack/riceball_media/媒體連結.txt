@@ -1,0 +1,36 @@
+﻿# RiceBall 嘉年華 媒體連結清單
+# 每行：分組＝網址。改好存檔後，雙擊「更新媒體連結.bat」，再到遊戲裡輸入 /reload 和 /function riceball:media/apply
+# 網址可以是 YouTube、mp4／mp3 直連、圖片網址；本機檔案放在 Prism 實例的 minecrafticeball_media 資料夾，寫成 water://local/riceball_media/檔名
+
+螢幕-中央廣場＝water://local/riceball_media/riceball_title.png
+螢幕-冰雪城堡＝water://local/riceball_media/riceball_title.png
+螢幕-雪峰運動區＝water://local/riceball_media/riceball_title.png
+螢幕-冬之森林＝water://local/riceball_media/riceball_title.png
+螢幕-嘉年華遊樂區＝water://local/riceball_media/riceball_title.png
+螢幕-雪街市集＝water://local/riceball_media/riceball_title.png
+螢幕-湖畔港口＝water://local/riceball_media/riceball_title.png
+螢幕-旅人宿區＝water://local/riceball_media/riceball_title.png
+螢幕-社交休閒區＝water://local/riceball_media/riceball_title.png
+螢幕-溫泉區＝water://local/riceball_media/riceball_title.png
+螢幕-冰晶花園＝water://local/riceball_media/riceball_title.png
+螢幕-會場入口＝water://local/riceball_media/riceball_title.png
+螢幕-雪球大亂鬥・搶旗大戰場＝water://local/riceball_media/riceball_title.png
+螢幕-冰面生存戰場＝water://local/riceball_media/riceball_title.png
+螢幕-TNT 跑酷場＝water://local/riceball_media/riceball_title.png
+螢幕-冰船競速場＝water://local/riceball_media/riceball_title.png
+螢幕-聖誕迷宮＝water://local/riceball_media/riceball_title.png
+螢幕-入口大道＝water://local/riceball_media/riceball_title.png
+音樂-星見台＝water://local/riceball_media/silent_night.ogg
+音樂-冰雪城堡＝water://local/riceball_media/silent_night.ogg
+音樂-冬之森林＝water://local/riceball_media/o_tannenbaum.ogg
+音樂-雪峰運動區＝water://local/riceball_media/jingle_bells.ogg
+音樂-中央廣場＝water://local/riceball_media/joy_to_the_world.ogg
+音樂-雪街市集＝water://local/riceball_media/deck_the_halls.ogg
+音樂-嘉年華遊樂區＝water://local/riceball_media/jingle_bells.ogg
+音樂-旅人宿區＝water://local/riceball_media/o_tannenbaum.ogg
+音樂-湖畔港口＝water://local/riceball_media/we_wish.ogg
+音樂-社交休閒區＝water://local/riceball_media/deck_the_halls.ogg
+音樂-溫泉區＝water://local/riceball_media/silent_night.ogg
+音樂-會場入口＝water://local/riceball_media/we_wish.ogg
+音樂-冰晶花園＝water://local/riceball_media/o_tannenbaum.ogg
+音樂-建築大賽花園＝water://local/riceball_media/joy_to_the_world.ogg

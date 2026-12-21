@@ -1,0 +1,1714 @@
+[
+ {
+  "group": "螢幕-中央廣場",
+  "kind": "screen",
+  "id": "screen_00",
+  "pos": [
+   39,
+   80,
+   -47
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-冰雪城堡",
+  "kind": "screen",
+  "id": "screen_01",
+  "pos": [
+   -20,
+   100,
+   -364
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-雪峰運動區",
+  "kind": "screen",
+  "id": "screen_02",
+  "pos": [
+   -245,
+   88,
+   -236
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-冬之森林",
+  "kind": "screen",
+  "id": "screen_03",
+  "pos": [
+   320,
+   95,
+   -272
+  ],
+  "facing": "south",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-嘉年華遊樂區",
+  "kind": "screen",
+  "id": "screen_04",
+  "pos": [
+   -329,
+   85,
+   -151
+  ],
+  "facing": "south",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-雪街市集",
+  "kind": "screen",
+  "id": "screen_05",
+  "pos": [
+   347,
+   89,
+   -27
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-湖畔港口",
+  "kind": "screen",
+  "id": "screen_06",
+  "pos": [
+   -594,
+   89,
+   113
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-旅人宿區",
+  "kind": "screen",
+  "id": "screen_07",
+  "pos": [
+   401,
+   88,
+   162
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-社交休閒區",
+  "kind": "screen",
+  "id": "screen_08",
+  "pos": [
+   -235,
+   77,
+   131
+  ],
+  "facing": "south",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-溫泉區",
+  "kind": "screen",
+  "id": "screen_09",
+  "pos": [
+   137,
+   69,
+   285
+  ],
+  "facing": "east",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-冰晶花園",
+  "kind": "screen",
+  "id": "screen_10",
+  "pos": [
+   -345,
+   84,
+   538
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-會場入口",
+  "kind": "screen",
+  "id": "screen_11",
+  "pos": [
+   -94,
+   73,
+   496
+  ],
+  "facing": "east",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-中央廣場",
+  "kind": "screen",
+  "id": "screen_12",
+  "pos": [
+   92,
+   78,
+   -20
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-中央廣場",
+  "kind": "screen",
+  "id": "screen_13",
+  "pos": [
+   -110,
+   77,
+   -7
+  ],
+  "facing": "east",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-中央廣場",
+  "kind": "screen",
+  "id": "screen_14",
+  "pos": [
+   76,
+   79,
+   34
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-雪球大亂鬥・搶旗大戰場",
+  "kind": "screen",
+  "id": "screen_15",
+  "pos": [
+   -477,
+   86,
+   -95
+  ],
+  "facing": "east",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-冰面生存戰場",
+  "kind": "screen",
+  "id": "screen_16",
+  "pos": [
+   -86,
+   77,
+   -61
+  ],
+  "facing": "east",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-TNT 跑酷場",
+  "kind": "screen",
+  "id": "screen_17",
+  "pos": [
+   179,
+   79,
+   -90
+  ],
+  "facing": "north",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-冰船競速場",
+  "kind": "screen",
+  "id": "screen_18",
+  "pos": [
+   -279,
+   81,
+   -195
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-聖誕迷宮",
+  "kind": "screen",
+  "id": "screen_19",
+  "pos": [
+   -194,
+   89,
+   508
+  ],
+  "facing": "west",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "group": "螢幕-入口大道",
+  "kind": "screen",
+  "id": "screen_20",
+  "pos": [
+   -8,
+   72,
+   413
+  ],
+  "facing": "west",
+  "w": 10,
+  "h": 6
+ },
+ {
+  "group": "螢幕-入口大道",
+  "kind": "screen",
+  "id": "screen_21",
+  "pos": [
+   -50,
+   82,
+   277
+  ],
+  "facing": "east",
+  "w": 10,
+  "h": 6
+ },
+ {
+  "group": "螢幕-入口大道",
+  "kind": "screen",
+  "id": "screen_22",
+  "pos": [
+   5,
+   74,
+   157
+  ],
+  "facing": "west",
+  "w": 10,
+  "h": 6
+ },
+ {
+  "group": "螢幕-入口大道",
+  "kind": "screen",
+  "id": "screen_23",
+  "pos": [
+   2,
+   77,
+   97
+  ],
+  "facing": "north",
+  "w": 10,
+  "h": 6
+ },
+ {
+  "group": "音樂-星見台",
+  "kind": "speaker",
+  "id": "speaker_000",
+  "zone": "stargaze",
+  "pos": [
+   371,
+   80,
+   -522
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-星見台",
+  "kind": "speaker",
+  "id": "speaker_001",
+  "zone": "stargaze",
+  "pos": [
+   402,
+   80,
+   -477
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-星見台",
+  "kind": "speaker",
+  "id": "speaker_002",
+  "zone": "stargaze",
+  "pos": [
+   448,
+   87,
+   -446
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_003",
+  "zone": "castle",
+  "pos": [
+   62,
+   106,
+   -412
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_004",
+  "zone": "castle",
+  "pos": [
+   -42,
+   106,
+   -389
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_005",
+  "zone": "castle",
+  "pos": [
+   162,
+   89,
+   -379
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_006",
+  "zone": "castle",
+  "pos": [
+   177,
+   89,
+   -373
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_007",
+  "zone": "forest",
+  "pos": [
+   408,
+   88,
+   -367
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_008",
+  "zone": "castle",
+  "pos": [
+   143,
+   87,
+   -359
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_009",
+  "zone": "castle",
+  "pos": [
+   -30,
+   97,
+   -351
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_010",
+  "zone": "forest",
+  "pos": [
+   441,
+   90,
+   -341
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_011",
+  "zone": "castle",
+  "pos": [
+   -72,
+   94,
+   -332
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_012",
+  "zone": "slope",
+  "pos": [
+   -175,
+   87,
+   -324
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰雪城堡",
+  "kind": "speaker",
+  "id": "speaker_013",
+  "zone": "castle",
+  "pos": [
+   138,
+   80,
+   -312
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_014",
+  "zone": "slope",
+  "pos": [
+   -270,
+   99,
+   -303
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_015",
+  "zone": "forest",
+  "pos": [
+   177,
+   79,
+   -292
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_016",
+  "zone": "slope",
+  "pos": [
+   -101,
+   81,
+   -280
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_017",
+  "zone": "slope",
+  "pos": [
+   -175,
+   82,
+   -271
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_018",
+  "zone": "forest",
+  "pos": [
+   223,
+   83,
+   -263
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_019",
+  "zone": "slope",
+  "pos": [
+   -221,
+   90,
+   -252
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_020",
+  "zone": "slope",
+  "pos": [
+   -219,
+   87,
+   -238
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_021",
+  "zone": "forest",
+  "pos": [
+   404,
+   94,
+   -226
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_022",
+  "zone": "slope",
+  "pos": [
+   -43,
+   74,
+   -207
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_023",
+  "zone": "slope",
+  "pos": [
+   -289,
+   82,
+   -182
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_024",
+  "zone": "plaza",
+  "pos": [
+   -15,
+   72,
+   -175
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_025",
+  "zone": "market",
+  "pos": [
+   212,
+   77,
+   -156
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_026",
+  "zone": "slope",
+  "pos": [
+   -134,
+   74,
+   -143
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_027",
+  "zone": "plaza",
+  "pos": [
+   112,
+   73,
+   -131
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冬之森林",
+  "kind": "speaker",
+  "id": "speaker_028",
+  "zone": "forest",
+  "pos": [
+   411,
+   82,
+   -119
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪峰運動區",
+  "kind": "speaker",
+  "id": "speaker_029",
+  "zone": "slope",
+  "pos": [
+   -172,
+   75,
+   -107
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_030",
+  "zone": "plaza",
+  "pos": [
+   23,
+   76,
+   -103
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_031",
+  "zone": "plaza",
+  "pos": [
+   111,
+   73,
+   -93
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_032",
+  "zone": "plaza",
+  "pos": [
+   99,
+   74,
+   -86
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_033",
+  "zone": "plaza",
+  "pos": [
+   50,
+   78,
+   -79
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-嘉年華遊樂區",
+  "kind": "speaker",
+  "id": "speaker_034",
+  "zone": "carnival",
+  "pos": [
+   -496,
+   86,
+   -73
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_035",
+  "zone": "market",
+  "pos": [
+   359,
+   87,
+   -68
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_036",
+  "zone": "plaza",
+  "pos": [
+   -161,
+   74,
+   -62
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-嘉年華遊樂區",
+  "kind": "speaker",
+  "id": "speaker_037",
+  "zone": "carnival",
+  "pos": [
+   -189,
+   74,
+   -54
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_038",
+  "zone": "market",
+  "pos": [
+   178,
+   78,
+   -47
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-嘉年華遊樂區",
+  "kind": "speaker",
+  "id": "speaker_039",
+  "zone": "carnival",
+  "pos": [
+   -303,
+   85,
+   -40
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_040",
+  "zone": "inn",
+  "pos": [
+   539,
+   88,
+   -29
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_041",
+  "zone": "inn",
+  "pos": [
+   413,
+   86,
+   -22
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-嘉年華遊樂區",
+  "kind": "speaker",
+  "id": "speaker_042",
+  "zone": "carnival",
+  "pos": [
+   -375,
+   80,
+   -16
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_043",
+  "zone": "inn",
+  "pos": [
+   481,
+   86,
+   -12
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-湖畔港口",
+  "kind": "speaker",
+  "id": "speaker_044",
+  "zone": "port",
+  "pos": [
+   -508,
+   73,
+   -6
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-湖畔港口",
+  "kind": "speaker",
+  "id": "speaker_045",
+  "zone": "port",
+  "pos": [
+   -524,
+   70,
+   5
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_046",
+  "zone": "market",
+  "pos": [
+   208,
+   88,
+   10
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_047",
+  "zone": "plaza",
+  "pos": [
+   -133,
+   73,
+   17
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_048",
+  "zone": "plaza",
+  "pos": [
+   -108,
+   77,
+   24
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_049",
+  "zone": "plaza",
+  "pos": [
+   97,
+   79,
+   28
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_050",
+  "zone": "inn",
+  "pos": [
+   413,
+   94,
+   38
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_051",
+  "zone": "plaza",
+  "pos": [
+   -78,
+   78,
+   47
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_052",
+  "zone": "market",
+  "pos": [
+   237,
+   84,
+   55
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_053",
+  "zone": "inn",
+  "pos": [
+   369,
+   88,
+   58
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_054",
+  "zone": "inn",
+  "pos": [
+   495,
+   94,
+   63
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_055",
+  "zone": "market",
+  "pos": [
+   320,
+   79,
+   69
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-雪街市集",
+  "kind": "speaker",
+  "id": "speaker_056",
+  "zone": "market",
+  "pos": [
+   260,
+   78,
+   78
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_057",
+  "zone": "plaza",
+  "pos": [
+   -17,
+   78,
+   88
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_058",
+  "zone": "plaza",
+  "pos": [
+   -56,
+   77,
+   100
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_059",
+  "zone": "social",
+  "pos": [
+   -209,
+   77,
+   109
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_060",
+  "zone": "onsen",
+  "pos": [
+   159,
+   79,
+   115
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_061",
+  "zone": "onsen",
+  "pos": [
+   147,
+   74,
+   120
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_062",
+  "zone": "plaza",
+  "pos": [
+   6,
+   76,
+   128
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_063",
+  "zone": "social",
+  "pos": [
+   -246,
+   77,
+   138
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_064",
+  "zone": "plaza",
+  "pos": [
+   -32,
+   74,
+   145
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-湖畔港口",
+  "kind": "speaker",
+  "id": "speaker_065",
+  "zone": "port",
+  "pos": [
+   -449,
+   84,
+   155
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-中央廣場",
+  "kind": "speaker",
+  "id": "speaker_066",
+  "zone": "plaza",
+  "pos": [
+   -53,
+   75,
+   167
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_067",
+  "zone": "social",
+  "pos": [
+   -291,
+   77,
+   173
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_068",
+  "zone": "social",
+  "pos": [
+   -155,
+   77,
+   183
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_069",
+  "zone": "inn",
+  "pos": [
+   418,
+   87,
+   195
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_070",
+  "zone": "inn",
+  "pos": [
+   535,
+   94,
+   203
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_071",
+  "zone": "social",
+  "pos": [
+   -337,
+   78,
+   216
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_072",
+  "zone": "onsen",
+  "pos": [
+   23,
+   75,
+   227
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-旅人宿區",
+  "kind": "speaker",
+  "id": "speaker_073",
+  "zone": "inn",
+  "pos": [
+   521,
+   92,
+   236
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_074",
+  "zone": "onsen",
+  "pos": [
+   339,
+   72,
+   244
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_075",
+  "zone": "onsen",
+  "pos": [
+   25,
+   77,
+   255
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_076",
+  "zone": "social",
+  "pos": [
+   -250,
+   77,
+   265
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_077",
+  "zone": "social",
+  "pos": [
+   -197,
+   77,
+   272
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_078",
+  "zone": "onsen",
+  "pos": [
+   309,
+   69,
+   280
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_079",
+  "zone": "social",
+  "pos": [
+   -193,
+   77,
+   289
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-社交休閒區",
+  "kind": "speaker",
+  "id": "speaker_080",
+  "zone": "social",
+  "pos": [
+   -80,
+   82,
+   302
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_081",
+  "zone": "onsen",
+  "pos": [
+   374,
+   82,
+   315
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_082",
+  "zone": "onsen",
+  "pos": [
+   163,
+   69,
+   334
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_083",
+  "zone": "entrance",
+  "pos": [
+   -24,
+   84,
+   350
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰晶花園",
+  "kind": "speaker",
+  "id": "speaker_084",
+  "zone": "crystal",
+  "pos": [
+   -319,
+   82,
+   372
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-溫泉區",
+  "kind": "speaker",
+  "id": "speaker_085",
+  "zone": "onsen",
+  "pos": [
+   95,
+   76,
+   383
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_086",
+  "zone": "entrance",
+  "pos": [
+   81,
+   76,
+   397
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰晶花園",
+  "kind": "speaker",
+  "id": "speaker_087",
+  "zone": "crystal",
+  "pos": [
+   -317,
+   84,
+   406
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_088",
+  "zone": "entrance",
+  "pos": [
+   -138,
+   73,
+   426
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_089",
+  "zone": "entrance",
+  "pos": [
+   95,
+   84,
+   446
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_090",
+  "zone": "entrance",
+  "pos": [
+   -58,
+   73,
+   458
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰晶花園",
+  "kind": "speaker",
+  "id": "speaker_091",
+  "zone": "crystal",
+  "pos": [
+   -210,
+   83,
+   469
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_092",
+  "zone": "entrance",
+  "pos": [
+   -187,
+   85,
+   490
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰晶花園",
+  "kind": "speaker",
+  "id": "speaker_093",
+  "zone": "crystal",
+  "pos": [
+   -304,
+   84,
+   504
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_094",
+  "zone": "entrance",
+  "pos": [
+   0,
+   74,
+   517
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-建築大賽花園",
+  "kind": "speaker",
+  "id": "speaker_095",
+  "zone": "buildcomp",
+  "pos": [
+   178,
+   86,
+   525
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_096",
+  "zone": "entrance",
+  "pos": [
+   112,
+   87,
+   532
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-冰晶花園",
+  "kind": "speaker",
+  "id": "speaker_097",
+  "zone": "crystal",
+  "pos": [
+   -352,
+   84,
+   540
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_098",
+  "zone": "entrance",
+  "pos": [
+   101,
+   82,
+   548
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ },
+ {
+  "group": "音樂-會場入口",
+  "kind": "speaker",
+  "id": "speaker_099",
+  "zone": "entrance",
+  "pos": [
+   -75,
+   73,
+   578
+  ],
+  "facing": "south",
+  "w": 1,
+  "h": 1
+ }
+]
