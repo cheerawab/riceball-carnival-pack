@@ -1,0 +1,1279 @@
+{
+ "format": 1,
+ "name": "飯糰聖誕嘉年華",
+ "version": "20261222a",
+ "minecraft": "1.20.1",
+ "forge": "47.4.29",
+ "files": [
+  {
+   "path": "config/DistantHorizons.toml",
+   "size": 38029,
+   "sha512": "54b4bede4e6b65aace5f5336be53920655a4c624158e3d49dbe22d17f3648489300b29fa895d9c1ea977c0268c66e9da6ae14895a904d999e1f5e83cba2f2961",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/DistantHorizons.toml",
+   "preserve": false
+  },
+  {
+   "path": "config/ambientsounds-client.json",
+   "size": 4198,
+   "sha512": "5e0c5d756ff9558171ab8935c1699a6b0da7c9ab22160faa8fff888e3645992a391ccb66f31705df286e5a26469e9784dd8a0b7ff5f3eed6743e882bac5e5581",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/ambientsounds-client.json",
+   "preserve": false
+  },
+  {
+   "path": "config/amendments-client.toml",
+   "size": 4363,
+   "sha512": "8d2ec92400a15f52ffda8f4751e218d6ef60755f0fd1c572f0ce8bbef8e9b9ac981bf22f03ba9eacadb6ae8474e1832146d73d3c227b3d3db9d01cb0fd461c4e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/amendments-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/amendments-common.toml",
+   "size": 5010,
+   "sha512": "568a3aecebfd6abf1ef253c71c9995b6b24fabeb19a4f40b9d2f7f25a2f9da9b9bba0efdc776be0c09140dcf8d844257afa33a15485acc850864f2360832c365",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/amendments-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/auroras-common.toml",
+   "size": 992,
+   "sha512": "62df2135ea0bde2bd81a1ac9fb830e2db93bc2a5fcdb51966780b2e1db6b3de285b28bb7c030863088d1ea64662f2d38069ad0bca16c77607c08d6ee2d46b92b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/auroras-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/auroras/aether.json",
+   "size": 1578,
+   "sha512": "4a4c7a8e452643bdf0c18af9fd0054de162610ce47913ad1e8307817f02e3b79e4bd1009927539fb53c42585ed94cfc273c390b2c8d94fe0ffdab82110a73ac6",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/auroras/aether.json",
+   "preserve": true
+  },
+  {
+   "path": "config/auroras/overworld.json",
+   "size": 1590,
+   "sha512": "6c4a4c27f95a1e7180c71ffefcf87baa724bf1ba1fa0346cbc42c4757457ecf5044691b65677af7a2e4d82bf1b028a4f3c83006e4e6252dbeb3ea225ed7a7adb",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/auroras/overworld.json",
+   "preserve": true
+  },
+  {
+   "path": "config/auroras/the_end.json",
+   "size": 1542,
+   "sha512": "9b062ffc3c7dfc21a598a5b8bf18a7eb2095f233c28b6f50eeae1cb7e25d5693daea5e52c075797b93bdf7b378d1f4fc2dd3b4a42f715a7deb94eeb732db0bf3",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/auroras/the_end.json",
+   "preserve": true
+  },
+  {
+   "path": "config/computercraft-client.toml",
+   "size": 567,
+   "sha512": "5a197e25078abd06a56c2ccf30c36f8f4fd618d6d23c3b774c7342604b268e5da2b4bfc09c340d252da528a22bfe47c20780a2db2df0556ffc0e16ba66af1af8",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/computercraft-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/create-client.toml",
+   "size": 4397,
+   "sha512": "ffaaa23d57b1b99e58659f9dedcef85436e53006e4e6f05c4a16f317e5d67e48c5302a9fc4ec946c9bf0bcae891808f1a9959d3c68c9585ae9f555e604a0f502",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/create-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/create-common.toml",
+   "size": 157,
+   "sha512": "2a7a156c26128022d9911852e33981c9d31e8310a70c662280c15cc816b865b82f2eb3fba0ddcc802e2223608aad9d0dc2155e9c5dbacd083df906250662240e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/create-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/dialog_client.cfg",
+   "size": 279,
+   "sha512": "ee0811b3771bf1262f2956c75f29406e2881a0f63345d9cad1bf40704b53744f62aebcd6f048b9231ede4b6adb0a74f13a06dfb4a2d44c01674bef04f7eba275",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/dialog_client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/dialog_options.cfg",
+   "size": 475,
+   "sha512": "0cc78c3c4474f963daeece6c1870179f595c26e7bf0a62433627d421cf9f0a5a489ed23b4e50bb5451d4d8f30e3868bad1ce12ee73e1354020c85cd4d5f30f50",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/dialog_options.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/highlight_client.cfg",
+   "size": 192,
+   "sha512": "c12577561d09ee6c6211a866284114e2e46d83af83c3b042c7ada3193ed99fbe0f7ce44424a89cfdb2fc38427548c629a98470562f02c7e3c6cfb67dba152567",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/highlight_client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/name_tag_client.cfg",
+   "size": 465,
+   "sha512": "f86c0131a578efae6fc6f055123ae89977c63355a74e24edb4f7615d894a02de184b41991294ce6b3c21bc94c20af46f8a65f34e76386041cc1e1d0432bcca0f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/name_tag_client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/npc_base.cfg",
+   "size": 571,
+   "sha512": "249b4e6217a17ae0c1e7c63194aad128a3318e28e1a668a985472a9d803683b31d5bf231c28a588b045172ab61d298b360b57ade1ef4dde5c4f6bd5677857866",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/npc_base.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/remote_texture.cfg",
+   "size": 247,
+   "sha512": "b7e57d016e1cacef53be2378cfeff29328759dee56f73facc8b3787c20f7389c3bbd22a2c02b7877f0f677160d23b4cd47d3e9baa3ebd310ecaedc5b76c4372f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/remote_texture.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/render_entity_type_support.cfg",
+   "size": 31656,
+   "sha512": "7e3f210c6ce26427fb9c361a0fcb1b39d9b69f57d20e66df5aef6d5f521936f0a0a9a384d5648a169bc3642e82977dbc3dedbeecd3190f5d1586a90ae22b3eb7",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/render_entity_type_support.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/security.cfg",
+   "size": 4384,
+   "sha512": "960d68f83873b661a4bb13822b6bdffbeca6278f1f945297fcbda512fd1aa7cbdd6a3672abc796499623072fdaf1859d6f2e4df864927bc3d777b977cced88e6",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/security.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/allay/allay_template.png",
+   "size": 246,
+   "sha512": "85a60bea62fa6e3f0b5b8d1d40af4f285743258d5c455be69aaa849b8795d8075319618251eea4450e0668b872a92c83a1bba62cc24ba73d2cf490b5c1db0875",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/allay/allay_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/cat/cat_template.png",
+   "size": 283,
+   "sha512": "8f04e065ea20e40ce32bc9f1cc823bcd0d1f405f85e5177a83fe9a3455ca3cc82591b4f7a750ea62acb229997764f76819917c3ce49861fbf4bca0e717243146",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/cat/cat_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/chicken/chicken_template.png",
+   "size": 287,
+   "sha512": "0bba182a48a6021bdd88d5f3a89854448762579cac6c0a0333c1f4bf1677abb4cb6ecb10bf01f009cbb298ab8b479b954a37a1fc170506aac2fa0691da2dcfbd",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/chicken/chicken_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/creeper/creeper_template.png",
+   "size": 255,
+   "sha512": "0a87a98101c76e118fb14c5ebdefc018938547f54e46d6916257e2d4c4df5119c9cc54746f55e84eba467659af6509cd8b7f0eebc401498762b53add67a825d7",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/creeper/creeper_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/ender_man/ender_man_template.png",
+   "size": 276,
+   "sha512": "0cdc553dc91d877e4bbf7ac2a5573b890317d7ac5c531be5296b6c4dcc94d893fc1f43bc7d09b5ffeb6bcf0db2128f83925345dba41bf99e283b69c3fc1c0abc",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/ender_man/ender_man_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/fairy/fairy_template.png",
+   "size": 434,
+   "sha512": "8abcb221ebbef44a688d967c98c74c4e4bf91bf546cce452808c22aa03de3dde65610351641adb53fbce176dd5eae9bbc7301666f19711d7adcbe57755b7e52d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/fairy/fairy_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/fox/fox_template.png",
+   "size": 335,
+   "sha512": "445d2e0ada6695822195fee79084317702b25230ad68222f96f354a577ceab8a6a19db273a811644b06883d73ed6f5f255060583ab409a0a48626510ff31d1d6",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/fox/fox_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/humanoid/humanoid_template.png",
+   "size": 360,
+   "sha512": "ed54c0bad8ef5dd1e6db952bc53a4a10f8ae021a543b4c0e5ab3b096ed60dfa6a89adf6bde45dcfc6204a1c0f2547078edac0ed3295a8bdc890415f26939daee",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/humanoid/humanoid_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+   "size": 384,
+   "sha512": "f280e81621d60e1d5ac91341309761a741e4aaa259eb2ee85194d1fca4307ff621665ec6989f441bfeadd921b7f82341df0d8562ca3f08442bee761d0a15088e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/husk/husk_template.png",
+   "size": 531,
+   "sha512": "0daea994b4c5f0bf13f4a6873288d26cc9463ca1fc26efef84b91df6c0647f593035eda46542338d03239caf1e2e08ecab2219bc4b1d8cb236640fbdb17d2e33",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/husk/husk_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/illager/illager_template.png",
+   "size": 300,
+   "sha512": "230a17a3976a2b8112e98e58cca2f292f7dfd294058e0e1bf00eb7557828cba5ef72034384233101ac1674302050df564178aad528f81e86fb1c2f8fd91c4385",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/illager/illager_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/iron_golem/iron_golem_template.png",
+   "size": 451,
+   "sha512": "93a969e2eb1651959f19345b8b27a61ca04dbe4b31f2f6174e761ba31b73bab21f971ec8784fc9de6a1085897933a87502de0d65d46c135e3044efe0346464d9",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/iron_golem/iron_golem_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/orc/orc_template.png",
+   "size": 521,
+   "sha512": "ae750350739a15c0c66c04f4c84a8dc4af48dd85ea747e31139d94cc17b9283d2a105cb7cb0a100db988210600182fc442dcdc726078b67b685f4d5502fb9e8f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/orc/orc_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/pig/pig_template.png",
+   "size": 270,
+   "sha512": "324c2b4c4f66f9b3cf5d483e5e801fbb827ef51e204c7f81e9c19dade9a787f1bf74c5185d6e0be5a446b0730a572b3efb59356961c30825945d6760994cf0cc",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/pig/pig_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/piglin/piglin_template.png",
+   "size": 361,
+   "sha512": "f793bd1c4dfff6c97cd5f2bab2ec592b020d258e6187eb88d439e119da79a0861478db39510d822c5ca1e56885f4901513116986c29ce3276a90958b787d34e2",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/piglin/piglin_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/skeleton/skeleton_template.png",
+   "size": 259,
+   "sha512": "a64370055cece452db6d1b45cf4417b64e5b036ba18e916c3d55204f9f6469459988f6d5793139abac259163c25e1efc477ac5b4284c32a68214969cde6196b3",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/skeleton/skeleton_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/spider/spider_template.png",
+   "size": 308,
+   "sha512": "9ce79d6f37b77b557bb5186757fe5f72611abc64ab3aaadf4337840e621ae0603d3a4b676f01a9c359e5e2a9485d7c8783f61d2c58a17d941b3d569d1e61232d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/spider/spider_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/stray/stray_template.png",
+   "size": 531,
+   "sha512": "0daea994b4c5f0bf13f4a6873288d26cc9463ca1fc26efef84b91df6c0647f593035eda46542338d03239caf1e2e08ecab2219bc4b1d8cb236640fbdb17d2e33",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/stray/stray_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/vex/vex_template.png",
+   "size": 247,
+   "sha512": "e2a4c650147d98ec7b3df0557c0784c2d0ca9828d351a538341e8147cec1e1179e06673565f1cb52f18cd03927470c771193e00c624018add70dae6b237ef37a",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/vex/vex_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/villager/villager_template.png",
+   "size": 357,
+   "sha512": "828deccb185ef3488fb188756365e873fd4bf9749dd05a79cabd000c714ecd1349ebe16115a07f1446ed8b513b44a6e3f331c8f882427318fb02e2c21f08247f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/villager/villager_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/villager/villager_without_hat_template.png",
+   "size": 331,
+   "sha512": "2d7364da3a3045932f09c829e5bd95e336f3135d98c4aeaa2c86cdea6520889a895eb8fbbf4a19320f65cbb91725c8cdff5a8590027844ed4ab0f697303c1ecc",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/villager/villager_without_hat_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/witch/witch_template.png",
+   "size": 431,
+   "sha512": "b0fa7a8338e33d5c85e9c81b3fa3b3e908f7601dcb0f4f685270ed208089904936c7caa0778c55fd6378b1d010022eff4de5a6235b500a6ac4d7de69cda0e40f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/witch/witch_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/wolf/wolf_template.png",
+   "size": 321,
+   "sha512": "2ca2db2db1f1d4313b06a1080b10d1267013e0005d23636366198aefa7e818e02d3f096ec52f435542a4c6aaf5208b227d878fd2c9b00c00c703bf2d4c4f4c93",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/wolf/wolf_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/zombie/zombie_template.png",
+   "size": 292,
+   "sha512": "cd0f1e4ba513ca0274b6c094e65365db973515d580024a4baa4506b50a814c45ebe77869770f2ef81cb352040774aff273b45e16f392cc06a3a04df464a5bba1",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/zombie/zombie_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+   "size": 356,
+   "sha512": "3b583d1575718ea345aebd3f9b27e92a291823c0aca91a21e11f97a7a345965b8a283d7a3a5d0b15cba1341f4e156ef877b81d3e5d7ea65ed8646a16ecb09eaa",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/skin/zombie_villager/zombie_villager_template.png",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/spawner_type.cfg",
+   "size": 1186,
+   "sha512": "316b8e509dda574941a7a0860bbf214a99d0f2f0fad7c00fdc2608b1430cdb7dacddf640fa0be323b59f732fc062be8ef2d76b1c36859ff9fd6f25010ce1d38d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/spawner_type.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/speech_bubble_client.cfg",
+   "size": 874,
+   "sha512": "3b1735c6754627701273061f300f9ace6c1abcee468009305a2815f5c0ccc68206b7fc7b24cf9be631d7f937e53e72a60fd09311bd280173e810d2308b308519",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/speech_bubble_client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/easy_npc/storage.cfg",
+   "size": 1146,
+   "sha512": "60dbb6e6f2f3eaa6035ed4b6624e4f52742a9cb193950d2000674aa8bab5cf3cbd31fb49823411a3d7b29892302f18ddfbc385a7f3ce1937b1fc250695d67e49",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/easy_npc/storage.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/embeddium-mixins.properties",
+   "size": 269,
+   "sha512": "a3d1f4abf56bde8ba41a7f1dd8f2e5667aed7228b21e9a0dff7fe7fd49f6f98d1572f64fd53d29025e72540a7261237545430d6c5c705d10ac0492d8642b9fcd",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/embeddium-mixins.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/embeddium-options.json",
+   "size": 851,
+   "sha512": "a16e8a696d02c4bb4cdf3c5be2a86e652cea995d83e8107dabe1667311a9532d9d52febd55ccc251a411c6b7edd44cdc1eef2eede6aaba7c79bbc7d18640ef8f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/embeddium-options.json",
+   "preserve": true
+  },
+  {
+   "path": "config/emotecraft.json",
+   "size": 1074,
+   "sha512": "e31ff19d1311d7ea5023efad63b60a532c2a8e3f0a0aff7a80aeb6e2c41ef14e043f4b1fd47cd60c7f2d039c8ea6688b9c587047ae477a6984d397c00fc782a8",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/emotecraft.json",
+   "preserve": false
+  },
+  {
+   "path": "config/emotecraft_emote_map.json",
+   "size": 117,
+   "sha512": "6bd56a5f2bfd22c15516e6d836f421e76f77a7efba038c9a8b5e06b91b6aeb9a63ccc8eae3f2e09f58d1ab6238ead97d339d82249936774bcaebd75ed261a084",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/emotecraft_emote_map.json",
+   "preserve": true
+  },
+  {
+   "path": "config/entityculling.json",
+   "size": 2248,
+   "sha512": "4ec9e69b2a81ec56e68680ca8f9536c18b50565b6ea4fd40f66cab50ea34bc7be7be55d21cd506c481cd7a0a56e37f1a562cf488ecaeabe71f937576635552df",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/entityculling.json",
+   "preserve": true
+  },
+  {
+   "path": "config/fabric/indigo-renderer.properties",
+   "size": 290,
+   "sha512": "40d6b61b57c5a9a424695fb8ae5720eac1a98f233004d3d4c0447d9c904d116028e3fd0053560eb506b63f2df7d84ecc1984ecba25a38c3ca39d5d284b0fb223",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/fabric/indigo-renderer.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/fairylights-client.toml",
+   "size": 263,
+   "sha512": "5b82322c2c383142453eab8a9623d2baf1bb4453e0f7fb9377f89d59c2685cf52b42a7516ffc49a97aa96c9274a7f86e985153a6d8c8ebd8d6b5f0899bc8ea08",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/fairylights-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/fairylights-common.toml",
+   "size": 181,
+   "sha512": "a77341baa3815242c138df95b4fb6a7e41af7330cf899cfa06d00e49a70e3bd0c730ca2d684267c8a1297a10d40d06674cdc85d9203d926883672d19e001d163",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/fairylights-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/ferritecore-mixin.toml",
+   "size": 1516,
+   "sha512": "9319b8a97c17b8f8f97ad2faf7b69575586e4050d4269a524c38499559a41ea6b4e991a7da7c49b5d26e1ed5f832b55d6753dc1807de1a2bfdbefeb57cfcf20a",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/ferritecore-mixin.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/flywheel-client.toml",
+   "size": 623,
+   "sha512": "7eb7f22591270e05882e776d7a95b21930927348079db47790736ed870a288c15aad8e9fdd4c7ac116acdb6027922285061b8cc60b86aaac8393ef08d1b5426e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/flywheel-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/fml.toml",
+   "size": 1147,
+   "sha512": "fe3596aa592dbc7a498e309f22ffc99c75a694e9574069e709b529d706af8bcf730b97343a8a4c03fb9ce2870675df58f6e7a544e1e833720073ff3ae4288a5f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/fml.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/forge-client.toml",
+   "size": 1628,
+   "sha512": "593e81e207de8b5d7b4f030d798560678eb63770b244a9543b0be6dff5612bd0c4fe429aa46c8c525da8204bc2744e07c80ae977b455d3c311739e07335bd6ef",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/forge-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/immediatelyfast.json",
+   "size": 1060,
+   "sha512": "6a1a3dfdd4c0bcf32ed49f2003ec47b744a89e2e271b55b7e8037bd51c2b292195f042b8348dd2ff15b0bb3101a9ddd187586c8d75fce5e280a2b743b9657d64",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/immediatelyfast.json",
+   "preserve": true
+  },
+  {
+   "path": "config/kiwi-client.yaml",
+   "size": 342,
+   "sha512": "9883f0aa5ac819ddd36c141979465504436059ca0a78847acf945295c4611d33987e3b3b5d8fe9176f30c501cebebc8adfad664f4583c04dba0c9f4b1959c759",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/kiwi-client.yaml",
+   "preserve": true
+  },
+  {
+   "path": "config/kiwi-common.yaml",
+   "size": 155,
+   "sha512": "7abf976da360b67c5e4628bb850162b5aea6de90b610084632bb063539b26e0e09b91c73d9b5e19baa92fcb6499c53fe05b40bbef5d7d1944cd0b2013f1f459b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/kiwi-common.yaml",
+   "preserve": true
+  },
+  {
+   "path": "config/modernfix-common.toml",
+   "size": 107,
+   "sha512": "edefe5862f5d3c14f3c9cc332f78b5e58336fd73b5a017dde55dd54a5b501ac2ba94cddaebaf30c13764e6a5ad32e7f4e2a04a56f85270694174c286f01e9f52",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/modernfix-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/modernfix-mixins.properties",
+   "size": 6643,
+   "sha512": "c2f3238e66751e9cf4af675edef2b2a5f61b66a4bb8b041f62b6848b20116a6d682d2db50e0c2984b4dd407add39197a8170041e145e379215e03a9d1f3f09d6",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/modernfix-mixins.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/moonlight-client.toml",
+   "size": 1027,
+   "sha512": "bb899f85768988b90b8e14e19884e2a3a2beb011b90eaaa195d22da8def61fd9b83e4b50fe85114bf1d489d2e064dc54a27d2c9f2ebfa0d19835a113a2526217",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/moonlight-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/moonlight-common.toml",
+   "size": 1023,
+   "sha512": "a134069580418cbe4b4532765483f10e18e6c78158afdeb35aef8bf8fe57893a10590ed308cc45fff36536d36f0c14c2bb1ff89e88f3a3598b14d59179e0203c",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/moonlight-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/oculus.properties",
+   "size": 297,
+   "sha512": "3693ea35e09fe664a376c992aa58ee1653f302d84a60df3caa49d364508f61ea2b28476eb0dd5376ef79b56ca79ba8793df57a74f081ba9bd590888582cfcc14",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/oculus.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/particlerain/config.json",
+   "size": 987,
+   "sha512": "84cc42ebf18124c2b12a24d32fd817e5f706760a2d691298d244abadd5cb59e5fc30669d38420a6188b4914b705cdddb41899647c07386f301ae1000bdab87e6",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/particlerain/config.json",
+   "preserve": true
+  },
+  {
+   "path": "config/ponder-client.toml",
+   "size": 619,
+   "sha512": "133b4ff898cba8e3cc3629cd68e90ddc29d0aaa84bccae095f27961421038a7dccf47cb7d346f3e5cb9d03ff77aa902f86e15c09b34fddf94bac4df3c5114c6d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/ponder-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/railways-client.toml",
+   "size": 2070,
+   "sha512": "c879b0ef62c0735c468beb32da9c756077ed4adabb441713e59317aebad453442d63b1b8cda324623d80746d7eb06ec5c8494587864b5c933c1fb7021e7f4e67",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/railways-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/railways-common.toml",
+   "size": 337,
+   "sha512": "737015a6dbd77496eb91d61e63a2da8f05a8b8d1780945531e7a07dac1bb5f5d5180ede85b62a8725afa9a0ce6ffd356b25fe1d2cd6ee1643875fbf55d44d37c",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/railways-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/snowrealmagic-client.yaml",
+   "size": 96,
+   "sha512": "7cd042ab0d8b1f0a243b0ac44e17e670ad9ed726b74b7185621298ace8d942a044f5d98bc9735c7aa82f745e254fee7d5dbd289e2d7348bb08b9df2146846f2a",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/snowrealmagic-client.yaml",
+   "preserve": true
+  },
+  {
+   "path": "config/snowrealmagic-common.yaml",
+   "size": 799,
+   "sha512": "29d4cedcdeabbd4dbaa11b0175b7d55337339dfd36dc833aed09b8dab6eaf14b3efdf4cafb074f0e7558471cb3613cc480075616673183f9bc860286a2cd70cb",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/snowrealmagic-common.yaml",
+   "preserve": true
+  },
+  {
+   "path": "config/snowyspirit-client.toml",
+   "size": 227,
+   "sha512": "48a89daf73b09a951c8433aee158a492104760a87d9e5196c980cc0df0f96fcb6ef662cc884c961221ed165f65e9f3c52fe105850088286e595867e334ae0c0e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/snowyspirit-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/snowyspirit-common.toml",
+   "size": 3700,
+   "sha512": "e00478a32951e40194ad872ccee0f11415af16a679afc99176f0019787a45cefd17af173096f9093739a5e889a613eca52a3962e27c5e28bbca6ad43cb1cc589",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/snowyspirit-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/sound_physics_remastered/occlusion.properties",
+   "size": 4831,
+   "sha512": "f36a4406261736f4051d586d0193aec1cf6c854ee67d9562cdeae42e9a0a9f1bf148214efe05d92862a068b08991a06ef2e192d1ffe089d2cbb7ba4e57bf6896",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/sound_physics_remastered/occlusion.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/sound_physics_remastered/reflectivity.properties",
+   "size": 4713,
+   "sha512": "ebe5d8c85986005f51d6ca09411114b142433ac4040a3d5d65ef5e5cda06c887a8b08f84f53b2ba8e7eb47274b80a2dbb98f9bc879df8b78564418cf94cc2201",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/sound_physics_remastered/reflectivity.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/sound_physics_remastered/sound_rates.properties",
+   "size": 64895,
+   "sha512": "e95685b077c2316aecbcc4f3efc130fc939008df68d74df0e4fe968d0467f9d233b81663ce86232cdd1548de7ccaf7b8464c7ac62644596cecc6ae836230639d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/sound_physics_remastered/sound_rates.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/sound_physics_remastered/soundphysics.properties",
+   "size": 5104,
+   "sha512": "4e5924f904bcb4e17072f5eb59798f614e7991ea8b3b8d5c6680453f73bc3cff4ef2097e7df1bee292d2e8b15ce2f506b3d068eb51ca428aca919b933c1ef881",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/sound_physics_remastered/soundphysics.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/spark/config.json",
+   "size": 117,
+   "sha512": "3a4451db88f6cac218913a454f5369917d3a5e6ced6bc7240412ec38698e6cfde4569c435e5047061e70e7e325ad862a92a4fb4caa378f1c75d2dfa401b6160b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/spark/config.json",
+   "preserve": true
+  },
+  {
+   "path": "config/stellarview-client.toml",
+   "size": 5534,
+   "sha512": "b493da10d702061ac1b2e2cd558bedcc811ed3d278bae7486d691a2b992d152ed91fee4d4c282104aca9c0b42d6a06d16c9fe5f05b5bf5bf2cb1ee8caa04e4e8",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/stellarview-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/supplementaries-client.toml",
+   "size": 9371,
+   "sha512": "98284ad23525690fc31e9377dbe4f2e1664afcf44d887dc797512513e56dab0c8ab16d4a57800502242c0ec98c207d673d544a08071f75466a8b20e9fdb31a6e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/supplementaries-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/supplementaries-common.toml",
+   "size": 24952,
+   "sha512": "e5c6c2f5a43fe8f675bdbf28546da6ebf7bddafa5bd30c4405a6171b45bf3e0e52e1627cb91ae7daede2b15eb864c36746c73831aaca53a6c855a571d8da5ad8",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/supplementaries-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/transition.json",
+   "size": 97,
+   "sha512": "5a6cd1e9fb12a87ebf415c26ea086aa03da9d05e31366514eda23eab19b7eb96709eb25c7e0cb16de5e77555bed58abb68d88ce4dd4c6e44d67a0abd97dc98ac",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/transition.json",
+   "preserve": true
+  },
+  {
+   "path": "config/trender.json",
+   "size": 44,
+   "sha512": "a2a59afad443811c5360b5d7d3ad164646548d115ad8f23af6e21398c3500faac6cc0217a2735b69bacea36755187401b4cd2bd11577d4a70fb4cd32c24f190d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/trender.json",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat-client.toml",
+   "size": 94,
+   "sha512": "00343533ed2f7f3b0779d2048b599e0e5a0b79d81f09e3b0946c88b33a837c3d8e7df344ee2a6c1c33129683d650b2f465e49785bb0a1de8e61ca1e3c24ced30",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/category-volumes.properties",
+   "size": 46,
+   "sha512": "7ec58440e609b57bb196309dabc2e057c4bb9c432df38d2baa7819edfe10795b58977393d346dc2ea9dcc77e200c70de8da7a4cfe7ea63912f4f0b00078c0381",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/category-volumes.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/player-volumes.properties",
+   "size": 44,
+   "sha512": "e9776935a1de755804b3796a2bcc0f0f883f45ebc8a39c53a9ba4890e43d335780eff6332c8ef9e592a62b07897e707c6fbb5b3e1bdf72e95b4fcc188277dba2",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/player-volumes.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/translations.properties",
+   "size": 1182,
+   "sha512": "6efec564b357663b15875076a19f1e61f925c820050e597fe521a3bee2c950a5047758c05aa532e69802651df375467c80898af124b255b9a247eac93c3bdd66",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/translations.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/username-cache.json",
+   "size": 2,
+   "sha512": "27c74670adb75075fad058d5ceaf7b20c4e7786c83bae8a32f626f9782af34c9a33c2046ef60fd2a7878d378e29fec851806bbd9a67878f3a9f1cda4830763fd",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/username-cache.json",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/voicechat-client.properties",
+   "size": 5063,
+   "sha512": "c0af1990e598177151514b0f71f8c6f53d789abd597afc85bf3af37dca3a83f5397d7471f25402bf3192dca5288e996caec0294b3368506b77f4e412d57304ef",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/voicechat-client.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/voicechat/voicechat-server.properties",
+   "size": 3072,
+   "sha512": "4f9af7948e2eebc7c0d772193a60044e32b8d30642bda0b4b19791e5496f51b64a24ec1d8632e35ed7629e7fe2096d0fa271b536ab308f8f7cc3917793e50252",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/voicechat/voicechat-server.properties",
+   "preserve": true
+  },
+  {
+   "path": "config/waterframes-client.toml",
+   "size": 1034,
+   "sha512": "a68fc93759eaf59234246b3a960f65503360d4c498c4cadf952e6608307a47f42f34e64a284248f923a5564da9d34a860fe027f11cc1bda3e2f87b96d9e91af2",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/waterframes-client.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/watermedia/custom_vlc_path.txt",
+   "size": 0,
+   "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/watermedia/custom_vlc_path.txt",
+   "preserve": true
+  },
+  {
+   "path": "config/waystones-common.toml",
+   "size": 6956,
+   "sha512": "239054fc4f278f0c64228df1c789ddce4e9531482df4917288243693f21ea6e040b64435b403a8766a7b2e59447f5a2cfc9a5bd0de1af5b1dde7a70d6193cbba",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/waystones-common.toml",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/lib/client.cfg",
+   "size": 26,
+   "sha512": "bdb681aeb61766238952ad062700f811d267c0f2aeac94e7cf356de36d91f19ea3e2c41dcaa5b2930479f9275bb5862e4ca47442286def6e3c9618c9ba932037",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/lib/client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/lib/common.cfg",
+   "size": 236,
+   "sha512": "164710fd669d75d25273e70531d9aba5f17ce68d063d9f060f58aac056f4f755c9466e294aceaa29d344fc1d88c1dffa021743f6c7a6a253a90f86dc2f48e331",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/lib/common.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/lib/profiles/default.cfg",
+   "size": 121,
+   "sha512": "02399da7ff280b84cbb078538e4e85e00c785cea8c2beb50457eb6ebabb91634ab131cc1bbd30692c286eee0467d27856cd2cac0c9c18d799bf19171d1d0a3fa",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/lib/profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/lib/server_profiles/default.cfg",
+   "size": 75,
+   "sha512": "69ca53142222df7b6eaa90b0145430ee5c038d9857938ec7b3a87755784ecd9571e22eec2e5941059b32da6bf2c4b78198abe3192b05f132dc32962096c3df7d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/lib/server_profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/client.cfg",
+   "size": 235,
+   "sha512": "45526f5d47396565801fa90b788c0818ce9fd390533b9a96331c0a2750554809adc7d33b89c657f3a68428228804495c3715ad97aa86d9756c46cde1b949f330",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/common.cfg",
+   "size": 147,
+   "sha512": "dba4271d6bed5a92406cf111ae3e209a57f05bfbc161e4016bfef72c915c69466e0c027f7c65e400b47c2cf037f1d0874ca0e85a20ee8dc1a0b182d2c5016682",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/common.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/default_radar_categories_client.json",
+   "size": 5531,
+   "sha512": "ab53e96cd54121a785f37ab87c5dad70c4187ac47e1b25b668f075dc2e418130dad6441dcb0907d12b149b64b517f4d1dee198d57b8042d5af50c900ef813f06",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/default_radar_categories_client.json",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/default_radar_categories_server.json",
+   "size": 4597,
+   "sha512": "3cc68ebc3b061d9475f2798d6589aa07c943bcee8e4eedc07647f2062392b55135b0726110f25676722f7fce12b8a655bea14b8eedf0eaa4c14b07176f69f9ab",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/default_radar_categories_server.json",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/profiles/default.cfg",
+   "size": 3825,
+   "sha512": "756501db46beff266f5530094922faf25fe91a7a8835265e04411c75a1284ba8153ef05a0eb59b9b9a64b5258bbd88de4804b2c376747ccf0f6df52fbf8814e9",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+   "size": 684,
+   "sha512": "24333ae933428753dfa60922bb114a91941b61f1a213a83ce05c795c8f2482d18faf4b965169d796a13fa29d790532b46fdbcae25652c05e88123fa57be8d991",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/minimap/server_profiles/default.cfg",
+   "size": 75,
+   "sha512": "69ca53142222df7b6eaa90b0145430ee5c038d9857938ec7b3a87755784ecd9571e22eec2e5941059b32da6bf2c4b78198abe3192b05f132dc32962096c3df7d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/minimap/server_profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/world-map/client.cfg",
+   "size": 521,
+   "sha512": "1d99e0646265f6fd043c86948eedf6138d4962adfb9da1fd579f5d0cfce1cb58ed586265067e4dd0e55dd80bf56a735b7f1d4692ef8a46c2c9678d9388588668",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/world-map/client.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/world-map/common.cfg",
+   "size": 141,
+   "sha512": "7c158354bb358390fa6c878669b66ef31e1357b9fc8a082b26e6fb52c617af4aa3bee48fc03e602497b0ad395f7995915ad9f87ba88550d82c2d8e89e3343651",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/world-map/common.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/world-map/profiles/default.cfg",
+   "size": 1619,
+   "sha512": "07c04255696b031cc6d567fe90ecac0e01fdaa3799bae24357e2ce2f2f43b1a6036da6f73e342b2de5def2a61dfe68ff16f70b5b9e3710da2b8acf908d1b7446",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/world-map/profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaero/world-map/server_profiles/default.cfg",
+   "size": 75,
+   "sha512": "69ca53142222df7b6eaa90b0145430ee5c038d9857938ec7b3a87755784ecd9571e22eec2e5941059b32da6bf2c4b78198abe3192b05f132dc32962096c3df7d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaero/world-map/server_profiles/default.cfg",
+   "preserve": true
+  },
+  {
+   "path": "config/xaerohud.txt",
+   "size": 123,
+   "sha512": "97f01c7a3fa251db33a77467d4f167d7fd2935a13113e96243c6e331a215f1f9ceb1baacac29876a784f12cbb345e8be58b40a3632513c85375819fe2a21400e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaerohud.txt",
+   "preserve": true
+  },
+  {
+   "path": "config/xaeropatreon.txt",
+   "size": 0,
+   "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/config/xaeropatreon.txt",
+   "preserve": true
+  },
+  {
+   "path": "kubejs/README.txt",
+   "size": 1203,
+   "sha512": "2a48a8544574fd05bf02ac0de38e43e7ca0942eb4c1d7de9a25ba22595ed6ff39bf056e4da9b1b49fc29aaebecc5805f5acdb3403e5997121f4f8c11f70c5941",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/kubejs/README.txt",
+   "preserve": false
+  },
+  {
+   "path": "kubejs/client_scripts/example.js",
+   "size": 126,
+   "sha512": "024af5d13ee82fd5dc64084b148b5335b5a38e42a7242aaa26bcf76405cfa1bef1dba7166809abf5f7a8b039bc9657df4cb3fdf88d035fb42f8a62c49139e547",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/kubejs/client_scripts/example.js",
+   "preserve": false
+  },
+  {
+   "path": "kubejs/config/client.properties",
+   "size": 375,
+   "sha512": "52d305ecae108fdf160188309c32903682d99867b3b766f6029b00c6f3cf4a8abea297ef5aab6d7a14a4ffec7ea41295a75917cc4800d7b165096d8014178a1b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/kubejs/config/client.properties",
+   "preserve": false
+  },
+  {
+   "path": "kubejs/config/common.properties",
+   "size": 342,
+   "sha512": "c6e1e25bc96fcc54b2188707be5bdfcaa9492aa2fb547cf88677a2ca3c13114cfdd59cf1b9d33d7c0918fe62dbe1f8d6740d45a6a204e227f1677efe8efb1522",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/kubejs/config/common.properties",
+   "preserve": false
+  },
+  {
+   "path": "kubejs/startup_scripts/example.js",
+   "size": 127,
+   "sha512": "7071a9f524d657683ab965d194b49641d36ed891ebb30797407ffe41323b24aefb7dc0f2edb8e81d35567dba9c06d2c430baa3e28defb134de87740d5410b2c7",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/kubejs/startup_scripts/example.js",
+   "preserve": false
+  },
+  {
+   "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "size": 53432741,
+   "sha512": "fe83669162df1b24702f3f2356273db57bf7baca1ada2a5d269ec4354eb99ad768338f3c3ef33e791c5bed89b04ed46a1d23a08ce1b48e220f4fee2c3ccef856",
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/Auroras-1.20.1-1.6.2.jar",
+   "size": 2119153,
+   "sha512": "41a678484369764a2acbd98ae153b0eb104a8e201cd5600dd1cd5b31ec4d94d72266044102c2d82273ddbd8c089cd854a18d6b1366ffa1e2aa403b58ecf5cfce",
+   "url": "https://cdn.modrinth.com/data/Q7VPWopC/versions/Y1QQeYYi/Auroras-1.20.1-1.6.2.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+   "size": 1144290,
+   "sha512": "c883749ebe3825694c9d7aad6f406ca6c30de70ca7621cbafb7ebbfaa54766db065b5abd66f42827abca19b25983b2884c425934f6d04d629dc9fa731fe9aa0c",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/ChKayKur/CreativeCore_FORGE_v2.12.40_mc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "size": 27700542,
+   "sha512": "2ac0a2fd34fe17bb3a3764bb53838f00595998a7e0b4bd70c5068aa9244626c6b0e622af548f97a1614dbb0b7c3df29b6d313edfc890d572dc361591c2a176c0",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6UnEfsRQ/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "size": 532063,
+   "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323",
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/Kiwi-1.20.1-Forge-11.10.3.jar",
+   "size": 1677733,
+   "sha512": "95357497d6042c6c1d33b222da06ada6eb03b78004720d0610cd82dc83e6f0a23bca2a87ba8c1a02b1de323e8235b94cb2107b5e3c04150fbb4760521173cdfc",
+   "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/NSxwah05/Kiwi-1.20.1-Forge-11.10.3.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+   "size": 346619,
+   "sha512": "7b3972ab9db7e90ac989c0d98e04771583b21141d76531f1905fa0438eb5b95cf89f283c0b43ac9f51e98bd373ccabc7fef8325912f97456bda8157f69a3ffbe",
+   "url": "https://cdn.modrinth.com/data/iJNje1E8/versions/aQw97T9l/SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/Steam_Rails-1.7.3+forge-mc1.20.1.jar",
+   "size": 17042037,
+   "sha512": "c46bd5e48e64914433157e8cb92f5679d3407fc6e3e3b40a1a41b043efa6f32a2eb9c486313358e92f9e4cf169710ab161bbfa86a2763afcadff3b6e92021175",
+   "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/7Uk6lWkU/Steam_Rails-1.7.3%2Bforge-mc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/Stellar.View-1.20.1-0.5.3-Forge.jar",
+   "size": 572158,
+   "sha512": "771a5dfd35e56de667b5b1a8db3e27a96ce4d446e549c87e1ef7bd535eaf2c62d1e426b19db4300081a75758dcdefb49f8cff75b8cab1d2ac7e7d3a3e9cd0f7d",
+   "url": "https://cdn.modrinth.com/data/Iairjv0A/versions/TeocbE6L/Stellar.View-1.20.1-0.5.3-Forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/amendments-1.20-2.2.6.jar",
+   "size": 1315525,
+   "sha512": "7d35e27c65d721011cf9d1b42e37630e4bb8eddf87da4d4344ecb1cc86596ae8f7fb8c942a327c7af0f2c4d1d8a6f77ea55a93d8731295cef837e55a8bdb8503",
+   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/nJORWvdh/amendments-1.20-2.2.6.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/architectury-9.2.14-forge.jar",
+   "size": 580602,
+   "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+   "size": 561741,
+   "sha512": "bdabc656c7f60d6476a7d8c3d1f7a3d174854c9c4a466a9ff9b220737b717bc8069229471f7cf7eac574ba15e1263b76da8fef2ed1a5273d53e1c9cbf041ad9b",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/cc-tweaked-1.20.1-forge-1.122.0.jar",
+   "size": 3190132,
+   "sha512": "83912db6dc3041fde888757fdc6512942bef14c6afe7bcee1e5dba150552891dece466421d771c7d4d80f8ccdb592c88ce27bd0ed23f00e22eee3cc167c72706",
+   "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/YFHKowXT/cc-tweaked-1.20.1-forge-1.122.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/create-1.20.1-6.0.8.jar",
+   "size": 19170905,
+   "sha512": "5b51f5d31437d9bfbf221b67459abd87260d284874e1e23b7ed1d522b23a48059a3b1d2c1c541428da35dc6be15561b4f3c7f36aac6df3a0e8db6a278f6b0316",
+   "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/easy_npc-forge-1.20.1-7.20.0.jar",
+   "size": 3081648,
+   "sha512": "a2882e1d6c270a826dbcc6550bc064bbadeeaa9d840d3f6c049f839dacfd9b7861e34c990cb4964bf7795711cf347deb4fcacdc73ef5f2e463b923f7f93d81e5",
+   "url": "https://cdn.modrinth.com/data/Epm6R3P2/versions/f2rg6keD/easy_npc-forge-1.20.1-7.20.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/easy_npc_bundle-forge-1.20.1-7.20.0.jar",
+   "size": 25440,
+   "sha512": "0350263ed949edc2d68f5ee897b4c1e814a8980d7ba41f799177cbf7ebfd56d5b3db344889525a2cfe6969f390d5085eb822a85abd66c5737ab5ff1f52768fcf",
+   "url": "https://cdn.modrinth.com/data/CgGEe1h3/versions/Z7aBHvQv/easy_npc_bundle-forge-1.20.1-7.20.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/easy_npc_config_ui-forge-1.20.1-7.20.0.jar",
+   "size": 1140070,
+   "sha512": "220f860a6e26bea079ece21422d561d6bab7d97b9d2d5e4c72ec1e862037a9fc4abe914dae69c6ffb9a535adf5ab0d8b6a9c02e1aea940705c061ad417eb0b41",
+   "url": "https://cdn.modrinth.com/data/uTGjf7vA/versions/ildEMjgZ/easy_npc_config_ui-forge-1.20.1-7.20.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "size": 1320675,
+   "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "size": 680255,
+   "sha512": "46ac9c5260232edd24f16d1724fe1acd0690f448927ba888add9d3a7a3a24fc6bec91ff171686ef7feb49f8ded40f9c7a53b25559ea8e9c60133dfdafde89e89",
+   "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/entityculling-forge-1.12.1-mc1.20.1.jar",
+   "size": 1528604,
+   "sha512": "661be0316c0722a40066d3b61f15f4cf75289d96f6ab1ae3594bb8babb5622f55a645b2fd8f79154e68a6a67e3e61fa8361736c65dc8779c66390616ce2b806d",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Udu5Sovd/entityculling-forge-1.12.1-mc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/fairylights-7.0.0-1.20.1.jar",
+   "size": 821317,
+   "sha512": "e07d7fa52768f4866fc36e1bd7f2120784cdd9f5a4a2b261c03634986ffbad396ddbf2cae8d4520da61810e001c95a51815e1cdf3dca84a45e5308466656b7c8",
+   "url": "https://mediafilez.forgecdn.net/files/4961/775/fairylights-7.0.0-1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+   "size": 1045192,
+   "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/handcrafted-forge-1.20.1-3.0.6.jar",
+   "size": 7111059,
+   "sha512": "d3c2eb6fad0c274d4ce9e121749252bcbc19a1b0ff5b619255a08f22e3aade51d3f3fd454712de5b1cb8242e78c2f320ab99d2c94f96f372b4089dbc66a8d78e",
+   "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/N7wZwOFy/handcrafted-forge-1.20.1-3.0.6.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/kubejs-forge-2001.6.5-build.26.jar",
+   "size": 1658792,
+   "sha512": "71ef9e5eb5f3bead86b635b42ad305d075c6487e631217b281d938193dcdc5fe0ff6bae8c86dd4e069726223a66e8690c0610f736c5a62910f60fd80edd575c1",
+   "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/hVR2xUSr/kubejs-forge-2001.6.5-build.26.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/mcw-lights-1.1.5-mc1.20.1forge.jar",
+   "size": 547779,
+   "sha512": "7da79e0c8fd7e0ac75aaf27a67b02f5d828b1d16d0c7536b65c9e0937f692b500bf90ea18ba8912d375d94fc271ba31897c0fa58e29dad4b76be67cb9a525d95",
+   "url": "https://cdn.modrinth.com/data/w4an97C2/versions/H1a9Tx4h/mcw-lights-1.1.5-mc1.20.1forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/modernfix-forge-5.28.0+mc1.20.1.jar",
+   "size": 1016430,
+   "sha512": "0d02b6e457743a06db3108465dda14fe0b6f49f92fec42b325b442726c5466c87cd6a1db1eab63de3da2ac213a126939cc5d6b9c22a8c3e49b9a6a8af867397b",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/WGwPXD1c/modernfix-forge-5.28.0%2Bmc1.20.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+   "size": 1423451,
+   "sha512": "972d18375a4d028e421d755c111d0a523787b831fabb3160d5c5eced0df9b863f2fb515582b6fc117995c2abf908e17eb6fd17e88cf62e0c8f6adcbd777a3f17",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5",
+   "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/particlerain-4.0.4+1.20.1-forge.jar",
+   "size": 1261437,
+   "sha512": "20e257a1e4352f60003dce3c3b740044e8033cc8b942f741ec423d528012bde40684e00822f94be105c8ade7685f4da6e30e5b98eab0a37938df30e1e21e19b6",
+   "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/tTSaCFRA/particlerain-4.0.4%2B1.20.1-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "size": 181437,
+   "sha512": "cb9f6a3aaa943823a85fdd716ddb3c7623af2b3520926c3a98d170c52d31908894808fb61c52bea39bae622dbab59d50b4bad56f7ca0533a9c3350d412c33729",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/rbcos-1.0.0.jar",
+   "size": 10254597,
+   "sha512": "c2801aaa1642bd76746879de31a1a7fe472c01d82641b0e93174840ff13fe6524b9dfc0f03d52e2fa8fea004ff026435b6ab136ad80a4d354b6443a1d1d4a37b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/mods/rbcos-1.0.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "size": 432753,
+   "sha512": "8dbe951d431545a7d18081a8b11a52a248e6d8ff9862ae6462b0f5a6f57ff523af12704c3adb071ae99a7c5c1dd895bd7875dea59f9c4956c1597a668b6e8820",
+   "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/OhsHaCcW/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/rhino-forge-2001.2.3-build.10.jar",
+   "size": 1798244,
+   "sha512": "4eb6a635f3eff3baa158539bd55344421cf69b15e28f7da8bf55f370a11c071f3525063a6f81b67fbfca550ad8aaab7e6208df87f65ca6ed2851edd46f032b58",
+   "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/uNALdylI/rhino-forge-2001.2.3-build.10.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/snowyspirit-1.20-3.0.12.jar",
+   "size": 5357128,
+   "sha512": "9bb3687aedbfc37e444c3269c6461db0e0fdf89666250eae741789381f353f7e1036c9e11f77ee2904fa48bd632a1db2be20574107d94b245e093b5e9330d71a",
+   "url": "https://cdn.modrinth.com/data/UiFDlI7w/versions/qVcfvRob/snowyspirit-1.20-3.0.12.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "size": 206984,
+   "sha512": "5509a7b51ec1d57aae2af0a0200bda474539fcfe28303f3ff0158ba95b8e7a88ae023d8a9bd97d4626a6a8ce809506e19cdcb05b76e8be5bf8a0450c5d6a46b1",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/x0sJ9PeR/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/spark-1.10.53-forge.jar",
+   "size": 3114590,
+   "sha512": "15c6a3753dcba380624643a1e19c856240e8f6bed280f908e1be12c6154a86284ac86405c806273842975e0b7270af93ea9b1db5cf575a3853e54e1088cf7343",
+   "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/supplementaries-1.20-3.1.45-forge.jar",
+   "size": 13687393,
+   "sha512": "c36348069266890b8476e515bd44a571c6632a406a61b2d2e4fc121fd47fdbb2127e28dbffc8dff0242b8e2dea1968e64c68a370408aee9d090b26070e767bdf",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "size": 4923439,
+   "sha512": "23c8b3a593fe506af8d8e0edc0afb45349777d5cdea41ffc3fa99afc2e3b9bc7770bb9951f674017ea5b3c23e111b0c6031ebd61820c9a0b5191e3992d9c8798",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/S11m0QIb/voicechat-forge-1.20.1-2.6.22.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+   "size": 255481,
+   "sha512": "1c73baa126c3cd8361b7ad4de2a2e7b61d0b48d7fe382934a2e5c6a3451a92fa385ce8b25f5f56f266b862a31b1ca41b8899f6ef436f7b8c20de1315b0b55673",
+   "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/v8wcp1KM/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/watermedia-2.1.36.jar",
+   "size": 37858040,
+   "sha512": "d5a2dd8177d1456cc59817bf2e0ff463eb62d2d17ed2e7f272c6d05daabc9c67c0ed97399c01f730f2fcd9c175cc2e0dafdba097891de4c464bae51e49e6dc70",
+   "url": "https://cdn.modrinth.com/data/G922NeHS/versions/yezkkXsZ/watermedia-2.1.36.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+   "size": 536782,
+   "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "size": 2196194,
+   "sha512": "9c566a2b9537c37b438a38a060cc251187e6643e96522466c50c90c7fa747a4e4edc3a5fff0f31fb042e1eeefd047df2a57d1bbe6a3d741837cef8cdb6426a25",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "size": 1429424,
+   "sha512": "a8c775ad1645cd3dc922072955fff65f7874bd6a1c99e6a61d370e7a9a5880e450ba61dafa6c719ad8f719fcff3b17ec6124b7f47288009547b4b136d81e5657",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "preserve": false
+  },
+  {
+   "path": "options.txt",
+   "size": 6762,
+   "sha512": "4c06b30dfc44decb52a79efc025587ca9f67a8260611ef8273294dabcaf69c053f65ab7b3bd51b946761587876e4f8744aac35332c5592ea682482ff9e3c4da4",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/options.txt",
+   "preserve": true
+  },
+  {
+   "path": "rbcos_rp/riceball_rp.zip",
+   "size": 23904885,
+   "sha512": "a06b10e94e96c5f92a07cfede77c95a40d931bcce62eaa507a23f153b355d9f70be96d27bffe059a3bdbaf08e7f6749e105632d9753614b5062c7aec8ce3c77c",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/rbcos_rp/riceball_rp.zip",
+   "preserve": false
+  },
+  {
+   "path": "rbupdate.jar",
+   "size": 25798,
+   "sha512": "7b9cda169a807b7822392fd6c6161ba037de0dbacfe0004f177ca375819ae5927cd3b3e0b27fe7ca9ae92a55b8ed4f7a4bb46e024e4955e3eb86b08fdf36e8e2",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/rbupdate.jar",
+   "preserve": false
+  },
+  {
+   "path": "rbupdate/rbupdate.jar",
+   "size": 25798,
+   "sha512": "7b9cda169a807b7822392fd6c6161ba037de0dbacfe0004f177ca375819ae5927cd3b3e0b27fe7ca9ae92a55b8ed4f7a4bb46e024e4955e3eb86b08fdf36e8e2",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/rbupdate/rbupdate.jar",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/deck_the_halls.ogg",
+   "size": 1018357,
+   "sha512": "c607fa8ef20919c3af067a599015cd1cd945810be9498df3ac0c1cd0e86f79eeca78a1d28f15ddcf3862581a3cde440ad6e1d2b98ea2044e14c10c9b7f57c82d",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/deck_the_halls.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/jingle_bells.ogg",
+   "size": 970749,
+   "sha512": "e531e137ea57f8a241044fff73c54b4961b7efb1b9f385231be2be1e15acdcc60a86d2ba26c351ca917f9633b575faec4d2a68edf5f28f1bed8fa74ae89b0e80",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/jingle_bells.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/joy_to_the_world.ogg",
+   "size": 1261883,
+   "sha512": "b1d86d6a7a6909f36c2722e7aa1a13837d0ae6c8380eea7ee2e1a1dd8252c8b690e9476705480b8bd28e9416b007320b0102b8776c88dd48b6f30d5957e1454c",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/joy_to_the_world.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/media_map.json",
+   "size": 23972,
+   "sha512": "532be11849c3d66f9e1140e57567a3aa753c7ff2c81f135e604b7047f38dc2f7ecd3ac973e4a11630c3b1fe63ac77c247bb8b39c614359e61d2b6426bc23cc68",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/media_map.json",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/o_tannenbaum.ogg",
+   "size": 383890,
+   "sha512": "26d64df78b36c9efd4530669e11f1e738c97516fa07cbd94dbf39863fa4818ae70ef66412aed95200df60d9074e56ad2128841485760dab99cf2d2c16ad6bb9b",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/o_tannenbaum.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/riceball_title.png",
+   "size": 55945,
+   "sha512": "25de5090ed3ef9f52a14bd187ce03cb344d2b8486184eef2ae776e8139395a8064b1e0a5025a385dd84c48c1798daa0d7300c4123dc9d1099656dd97da5b3e6f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/riceball_title.png",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/silent_night.ogg",
+   "size": 795282,
+   "sha512": "1f42c2ae45153310ab495b080c43f70d3dfdd738317bae8b0dd231f80c1a9f95003a122de5cc875ca9ba108ba4d7a084d56604f969897cb55ded8f1861be3df3",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/silent_night.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/update_media_links.ps1",
+   "size": 2355,
+   "sha512": "f6a9d10d2e850b56f80aaf1ea0504146bc93681eeced8fefe08362f3c558199f6581ad030aa04b05976ba9cdc9656cdd2f1d5da9ba6e8acbb306efaed7f79d80",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/update_media_links.ps1",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/we_wish.ogg",
+   "size": 370217,
+   "sha512": "1d4e8ea38c18c48d3f9ca9e464778f18a038201529e3b18d5f39ce8265682a8104d686d77f5c3acb4ab84d909a18651ca28df9aa564a0e0538b371cc5fdd36b1",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/we_wish.ogg",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/媒體連結.txt",
+   "size": 2671,
+   "sha512": "0251c09803f7ac699fef7641cf95836742d8864ad1466e2b66ec0321874a4f97409d1f942b06c4c5ab8f5bd7d3f8b8889a595471ecdfd584261c14e69b3a6b2f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/%E5%AA%92%E9%AB%94%E9%80%A3%E7%B5%90.txt",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/更新媒體連結.bat",
+   "size": 118,
+   "sha512": "fa0ef74bdb591b26bb7e77823e23b0f171b51f66ebc84b25d1d971e2b63dfb5821bfac79e2790cbe7547f5b79efaf940996c487ac3922e04337fa86af75583e4",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/%E6%9B%B4%E6%96%B0%E5%AA%92%E9%AB%94%E9%80%A3%E7%B5%90.bat",
+   "preserve": false
+  },
+  {
+   "path": "riceball_media/說明.txt",
+   "size": 1063,
+   "sha512": "311932223398a3541de5624f857037583507eab587fb5ec2febf29efc16c432d763cee667e0507f9fb2f73502a4d5db4c2c3d190ba945f59efc77ce07b7ec470",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/riceball_media/%E8%AA%AA%E6%98%8E.txt",
+   "preserve": false
+  },
+  {
+   "path": "servers.dat",
+   "size": 102,
+   "sha512": "fcf485b4a6b42a1c93d18b04faf3001ac1a57fe8fc1f55650ed83b00c8ecaba37c100179c965784534141199cfe84f43edf66b52790b0f2a6d70bcc13a3b6c4f",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/servers.dat",
+   "preserve": true
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+   "size": 567387,
+   "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+   "preserve": false
+  },
+  {
+   "path": "shaderpacks/Sildur's Vibrant Shaders v2.02 Extreme.zip",
+   "size": 251371,
+   "sha512": "da6d9cfdfaedfe96741f7b61d69a650d4b2f7a02f744b9e0935873135b9b9fff74ea73c44c74c22c828e7a42783e25db767d5ef867d47f4d907e5aedb1294971",
+   "url": "https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip",
+   "preserve": false
+  },
+  {
+   "path": "shaderpacks/sildurs-vibrant-shaders.pw.toml",
+   "size": 1655,
+   "sha512": "0eba92042594b47fb98ef8800f34a7fee5f8e07967742b7f7f96e0d6aee4a8f70a86f537bcc8bbff36cb04e56b3d6a463d7454a072bc1a376d2ee8e8d03702a3",
+   "url": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/pack/shaderpacks/sildurs-vibrant-shaders.pw.toml",
+   "preserve": false
+  }
+ ],
+ "vlcBase": "https://raw.githubusercontent.com/cheerawab/riceball-carnival-pack/d5a7cec4f7c48780484ab65e0867828dc9f63039/vlc/",
+ "source": "github",
+ "commit": "d5a7cec4f7c48780484ab65e0867828dc9f63039"
+}
