@@ -4,7 +4,7 @@
 
 **玩家不需要手動下載這裡的任何東西。** 請使用主辦提供的活動啟動器，按「啟動」就會自動更新到最新版。
 
-- 目前整合包版本：`20261222f`
+- 目前整合包版本：`20261223d`
 - `manifest.json`：整合包檔案清單（每個檔案的路徑、大小、sha512 與下載網址），更新器只下載有變動的檔案並逐一驗證雜湊。
 - `pack/`：主辦自製的檔案（活動模組、資源包、設定檔、腳本、更新器本身等）。清單裡的網址指向「特定 commit」的固定網址，所以每個版本的內容都不會被改動，舊版本會一直保留在 git 歷史中。
 - `vlc/`：macOS 用的影片／音樂播放元件（VLC 3.0.21），見下方授權說明。
@@ -22,7 +22,7 @@
 
 ## 第三方檔案的來源平台
 
-**Modrinth**（44 個）：
+**Modrinth**（43 個）：
 
 - AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar
 - Auroras-1.20.1-1.6.2.jar
@@ -60,7 +60,6 @@
 - sound-physics-remastered-forge-1.20.1-1.5.1.jar
 - spark-1.10.53-forge.jar
 - supplementaries-1.20-3.1.45-forge.jar
-- voicechat-forge-1.20.1-2.6.22.jar
 - waterframes-FORGE-mc1.20.1-v2.1.22.jar
 - watermedia-2.1.36.jar
 - waystones-forge-1.20.1-14.1.21.jar
